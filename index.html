@@ -1,0 +1,222 @@
+<!--
+AJ STUDIOS – SINGLE FILE MVP (FINALIZED)
+Vanilla HTML + CSS + JS
+Responsive, animated, content-complete
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AJ Studios – SaaS & Digital Products</title>
+  <meta name="description" content="AJ Studios builds SaaS, platforms and digital products with global impact." />
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:Inter,sans-serif;background:#0b0b0b;color:#fff;overflow-x:hidden}
+    img{max-width:100%;display:block}
+    a{color:#fff;text-decoration:none;opacity:.9}
+    a:hover{opacity:1}
+    section{padding:100px 6vw}
+    h1{font-size:64px;font-weight:300;line-height:1.05}
+    h2{font-size:36px;font-weight:400;margin-bottom:24px}
+    h3{font-size:20px;font-weight:500;margin-bottom:8px}
+    p{color:#b5b5b5;line-height:1.6;font-size:15px}
+
+    /* LOADER */
+    #loader{position:fixed;inset:0;z-index:999;background:#000;display:flex;align-items:center;justify-content:center}
+
+    /* NAV */
+    nav{position:fixed;top:0;width:100%;padding:24px 6vw;display:flex;justify-content:space-between;z-index:10;background:rgba(0,0,0,.6);backdrop-filter:blur(6px)}
+    nav .links a{margin-left:24px;font-size:14px}
+
+    /* HERO */
+    .hero{padding-top:160px;position:relative}
+    .hero-bg{position:absolute;inset:0;background:url('hero.png') center/cover no-repeat;filter:grayscale(1) contrast(1.1)}
+    .hero-overlay{position:absolute;inset:0;background:rgba(0,0,0,.55)}
+    .hero-card{position:relative;max-width:1100px;padding:48px;border-radius:28px;background:rgba(255,255,255,.05);backdrop-filter:blur(8px)}
+
+    .tags span{display:inline-block;border:1px solid #555;border-radius:999px;padding:6px 14px;margin:6px;font-size:13px}
+
+    /* STATEMENT */
+    .statement{max-width:760px;font-size:20px;color:#eaeaea}
+
+    /* APPROACH */
+    .approach-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px;margin-top:40px}
+    .approach-card{border-top:1px solid #333;padding-top:20px}
+
+    /* SERVICES */
+    .services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px}
+    .service-card{background:#141414;border-radius:20px;overflow:hidden;border:1px solid #222}
+    .service-card img{height:220px;object-fit:cover}
+    .service-card div{padding:24px}
+
+    /* WORK */
+    .work-img{border-radius:24px;overflow:hidden;max-width:900px}
+
+    /* FOOTER */
+    footer{padding:100px 6vw;background:#050505}
+    .footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:40px}
+    .footer-grid a{display:block;margin-bottom:8px;color:#aaa}
+
+    /* MOBILE */
+    @media(max-width:768px){
+      h1{font-size:42px}
+      section{padding:80px 6vw}
+    }
+  </style>
+</head>
+<body>
+
+<div id="loader"><h2>AJ Studios</h2></div>
+
+<nav>
+  <span><a href="#hero">AJ Studios</a></span>
+  <div class="links">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-card">
+    <h1>AJ<br>Studios *</h1>
+    <p style="margin-top:16px">We design, build and scale SaaS products and digital platforms for ambitious teams.</p>
+    <div class="tags" style="margin-top:24px">
+      <span>SaaS</span><span>AI</span><span>Cloud</span><span>Analytics</span><span>Web</span>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <p class="statement">
+    AJ Studios is a digital-first product studio focused on creating meaningful technology.
+    We partner with founders and organizations to transform ideas into scalable, reliable and impactful products.
+  </p>
+
+  <div class="approach-grid">
+    <div class="approach-card">
+      <h3>Our Approach</h3>
+      <p>We start with clarity. Understanding the problem deeply allows us to design solutions that last and scale.</p>
+    </div>
+    <div class="approach-card">
+      <h3>Execution</h3>
+      <p>We move fast without breaking fundamentals. Quality, performance and security come first.</p>
+    </div>
+    <div class="approach-card">
+      <h3>Partnership</h3>
+      <p>We work as an extension of your team, not a vendor. Long-term success matters.</p>
+    </div>
+    <div class="approach-card">
+      <h3>Growth</h3>
+      <p>Data-driven decisions help us continuously improve products and outcomes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <h2>Services</h2>
+  <div class="services-grid">
+    <div class="service-card">
+      <img src="marketing.jpg" alt="Marketing" />
+      <div>
+        <h3>Marketing</h3>
+        <p>We help SaaS products acquire, convert and retain users through focused growth strategies.</p>
+        <a href="#contact">Learn more →</a>
+      </div>
+    </div>
+    <div class="service-card">
+      <img src="web-dev.jpg" alt="Web Development" />
+      <div>
+        <h3>Web Development</h3>
+        <p>From MVPs to scalable platforms, we build fast, secure and future-ready applications.</p>
+        <a href="#contact">Learn more →</a>
+      </div>
+    </div>
+    <div class="service-card">
+      <img src="motion-design.jpg" alt="Motion Design" />
+      <div>
+        <h3>Motion & UX</h3>
+        <p>Thoughtful motion and interaction design that elevates user experience.</p>
+        <a href="#contact">Learn more →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work">
+  <h2>Selected Work</h2>
+  <p>Some of our recent explorations and client collaborations.</p>
+
+  <div class="work-img" style="margin-top:32px">
+    <img src="hero.png" alt="Project visual" />
+  </div>
+
+  <!-- CLIENT REVIEW -->
+  <div style="max-width:720px;margin-top:40px;border-top:1px solid #222;padding-top:24px">
+    <p style="font-size:18px;color:#eaeaea">
+      “AJ Studios helped us take our idea from an early concept to a fully functional SaaS platform.
+      Their attention to detail, technical depth, and product mindset made a real difference.
+      We saw faster iterations, clearer direction, and a product we’re proud to ship.”
+    </p>
+    <p style="margin-top:16px;color:#999">
+      — Alex Morgan (Dummy client), Founder & CEO, NovaCloud
+    </p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="text-align:center">
+  <h2>Let’s Connect</h2>
+  <p>Have a project in mind or want to collaborate? Let’s talk.</p>
+  <p style="margin-top:16px"><a href="mailto:hello@ajstudios.com">hello@ajstudios.com</a></p>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <h3>AJ Studios</h3>
+      <p>Building digital products with purpose.</p>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <a href="mailto:hello@ajstudios.com">hello@ajstudios.com</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">Twitter</a>
+    </div>
+  </div>
+  <p style="margin-top:40px;color:#666">© 2026 AJ Studios. All rights reserved.</p>
+</footer>
+
+<script>
+  gsap.registerPlugin(ScrollTrigger)
+
+  window.addEventListener('load',()=>{
+    gsap.to('#loader',{y:'-100%',duration:1.2,delay:0.8})
+  })
+
+  gsap.utils.toArray('section').forEach(sec=>{
+    gsap.from(sec,{opacity:0,y:60,duration:1,scrollTrigger:{trigger:sec,start:'top 85%'}})
+  })
+</script>
+
+</body>
+</html>
